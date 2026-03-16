@@ -1,0 +1,9 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+
+# Neovim runtime/cache (not part of config snapshot)
+nvim-data/
+
+# Optional local secrets
+*.env
